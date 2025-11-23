@@ -1,0 +1,14 @@
+# Зависимости для тестирования модели классификации отходов
+
+# Для Intel Mac или Linux/Windows:
+# tensorflow>=2.13.0
+# keras>=2.13.0
+
+# Для Mac M1/M2 (Apple Silicon) раскомментируйте эти строки:
+tensorflow-macos>=2.13.0
+tensorflow-metal>=1.0.0
+
+# Общие зависимости:
+opencv-python>=4.8.0
+numpy>=1.24.0,<2.0.0
+
